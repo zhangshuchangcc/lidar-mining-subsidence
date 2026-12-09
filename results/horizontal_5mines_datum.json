@@ -1,0 +1,58 @@
+{
+  "status": "observed",
+  "n_exterior": 123,
+  "du_x_datum": 0.01296645368556349,
+  "du_y_datum": -0.028555212668583352,
+  "exterior_ncc_mad_m": 0.3078824129688439,
+  "by_block": {
+    "Enlow Fork": {
+      "status": "observed",
+      "n_exterior": 23,
+      "du_x_datum": 0.19173343077514618,
+      "du_y_datum": -0.16959888733402806,
+      "exterior_ncc_mad_m": 0.387224309732664
+    },
+    "Bailey": {
+      "status": "observed",
+      "n_exterior": 31,
+      "du_x_datum": -0.0004183482060368543,
+      "du_y_datum": 0.1548417501314903,
+      "exterior_ncc_mad_m": 0.2222206742832541
+    },
+    "Cumberland": {
+      "status": "observed",
+      "n_exterior": 12,
+      "du_x_datum": -0.05696869235375701,
+      "du_y_datum": -0.16477138499508137,
+      "exterior_ncc_mad_m": 0.1998287841507959
+    },
+    "Emerald": {
+      "status": "observed",
+      "n_exterior": 30,
+      "du_x_datum": -0.07546020762669911,
+      "du_y_datum": -0.05393833879872093,
+      "exterior_ncc_mad_m": 0.27089756098829976
+    },
+    "Monongalia": {
+      "status": "observed",
+      "n_exterior": 27,
+      "du_x_datum": 0.05517248434175926,
+      "du_y_datum": -0.11424047862438075,
+      "exterior_ncc_mad_m": 0.3050146559866227
+    }
+  },
+  "available_mines": [
+    "Enlow Fork",
+    "Bailey",
+    "Cumberland",
+    "Emerald",
+    "Monongalia"
+  ],
+  "dataset_id": "2294c1a9677f7f6c249ba877e78278dcb489cc9d8324fa59874a8f37e371ecd3",
+  "bootstrap_replicates": 5000,
+  "amplitude": "model horizontal magnitude (m)",
+  "correlations": "pooled east and north components",
+  "along_projection": "pooled-datum NCC displacement projected onto model unit vector",
+  "delta_rmse": "EL-TGIM minus zero",
+  "seed": 2026
+}

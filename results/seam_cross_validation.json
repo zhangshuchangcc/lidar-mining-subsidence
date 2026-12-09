@@ -1,0 +1,66 @@
+{
+  "n_contact": 2962,
+  "n_portal": 0,
+  "folds": 5,
+  "support": "contacts_only",
+  "raw_contacts": 11952,
+  "raw_portals": 0,
+  "contact_holdout_rmse_m": 8.611388716183908,
+  "holdout_rmse_m": 8.611388716183908,
+  "sample_columns": [
+    "x",
+    "y",
+    "z_seam_obs",
+    "source_type",
+    "mine_idx"
+  ],
+  "source_types": [
+    "2006_exterior_contact",
+    "portal"
+  ],
+  "mine_index": [
+    "Enlow Fork",
+    "Bailey",
+    "Cumberland",
+    "Emerald",
+    "Monongalia"
+  ],
+  "overlap_assignment": "nearest mine panel footprint; ties use mine index",
+  "lomo": [
+    {
+      "held_out": "Enlow Fork",
+      "n_train": 4702,
+      "n_held_out": 7250,
+      "held_out_rmse_m": 43.90451853338494,
+      "held_out_contact_rmse_m": 43.90451853338494
+    },
+    {
+      "held_out": "Bailey",
+      "n_train": 10667,
+      "n_held_out": 1285,
+      "held_out_rmse_m": 52.072228587241945,
+      "held_out_contact_rmse_m": 52.072228587241945
+    },
+    {
+      "held_out": "Cumberland",
+      "n_train": 11457,
+      "n_held_out": 495,
+      "held_out_rmse_m": 20.413316976599287,
+      "held_out_contact_rmse_m": 20.413316976599287
+    },
+    {
+      "held_out": "Emerald",
+      "n_train": 9203,
+      "n_held_out": 2749,
+      "held_out_rmse_m": 28.546412984284945,
+      "held_out_contact_rmse_m": 28.546412984284945
+    },
+    {
+      "held_out": "Monongalia",
+      "n_train": 11779,
+      "n_held_out": 173,
+      "held_out_rmse_m": 18.949494821371932,
+      "held_out_contact_rmse_m": 18.949494821371932
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "observed",
+  "n_exterior": 54,
+  "du_x_datum": 0.04661617709118726,
+  "du_y_datum": 0.07893022859304366,
+  "exterior_ncc_mad_m": 0.31091087770855774,
+  "by_block": {
+    "Enlow Fork": {
+      "status": "observed",
+      "n_exterior": 23,
+      "du_x_datum": 0.19173343077514618,
+      "du_y_datum": -0.16959888733402806,
+      "exterior_ncc_mad_m": 0.387224309732664
+    },
+    "Bailey": {
+      "status": "observed",
+      "n_exterior": 31,
+      "du_x_datum": -0.0004183482060368543,
+      "du_y_datum": 0.1548417501314903,
+      "exterior_ncc_mad_m": 0.2222206742832541
+    }
+  }
+}

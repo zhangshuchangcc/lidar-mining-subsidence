@@ -1,0 +1,14 @@
+{
+  "crs": "EPSG:26917",
+  "strain_unit": "mm/m",
+  "w_true_eltgim": "modelled downward subsidence in metres",
+  "polygon_columns": [
+    "panel_index",
+    "line_index",
+    "east_from_left_m",
+    "north_from_top_m"
+  ],
+  "transect_coordinates": "metres east and north from upper left corner",
+  "fits": "leave-one-mine-out",
+  "grid_spacing_m": 2
+}

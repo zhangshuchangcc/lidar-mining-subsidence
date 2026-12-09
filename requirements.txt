@@ -1,0 +1,19 @@
+# Computation and data access
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+rasterio>=1.4
+affine>=2.4
+shapely>=2.0
+pyproj>=3.6
+requests>=2.31
+threadpoolctl>=3.1
+numba>=0.59
+
+# Figures and test runner
+matplotlib>=3.8
+pandas>=2.0
+Pillow>=10
+pyvista>=0.45
+PyMuPDF>=1.24
+pytest>=8
